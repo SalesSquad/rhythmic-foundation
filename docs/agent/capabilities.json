@@ -1,0 +1,16 @@
+{
+  "schema": "agents.capabilities/v1",
+  "capabilities": [
+    {
+      "id": "rhythmic-foundation.concept-guide",
+      "summary": "Read the project’s documented rhythmic creative direction inventory.",
+      "module": "README.md",
+      "operation": "Read the Core Idea and Bigger Picture Directions sections for concept planning. Documentation only; no implementation or runtime is supplied.",
+      "evidence": [
+        "docs/agent/README.md"
+      ],
+      "accepts": [],
+      "produces": []
+    }
+  ]
+}
